@@ -112,122 +112,111 @@ https://taifood-blog.asia/embed/f1/2026/qatar/race
 https://taifood-blog.asia/embed/qatar-grand-prix---race-33000
 #EXTINF:-1 tvg-name="DAZN ESPANOL [FHD]" tvg-logo="" group-title="29-11-2026",22:55 - 00:45 - Formula 1 - DAZN ESPANOL [FHD]
 https://taifood-blog.asia/embed/qatar-grand-prix---race-33002
-#EXTINF:-1 tvg-name="SonyLiv FHD (ENG)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv FHD (ENG)
+#EXTINF:-1 tvg-name="TNT SPORTS - FHD" tvg-logo="" group-title="30-11-2026",20:00 - 23:00 - SNOOKER  vs SNOOKER - TNT SPORTS - FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
-#EXTINF:-1 tvg-name="WILLOW - FHD" tvg-logo="https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - WILLOW - FHD
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-name="EUROSPORT EN - FHD" tvg-logo="" group-title="30-11-2026",20:00 - 23:00 - SNOOKER  vs SNOOKER - EUROSPORT EN - FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd
-#EXTINF:-1 tvg-name="TNT SPORTS FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - TNT SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd
+#EXTINF:-1 tvg-name="EUROSPORT CZ - FHD" tvg-logo="" group-title="30-11-2026",20:00 - 23:00 - SNOOKER  vs SNOOKER - EUROSPORT CZ - FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-name="SonyLiv - ALT" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv - ALT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
-#EXTINF:-1 tvg-name="WILLOW - ALT" tvg-logo="https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - WILLOW - ALT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd
-#EXTINF:-1 tvg-name="TAPMAD FHD" tvg-logo="" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - TAPMAD FHD
-#KODIPROP:http-referer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8?
-#EXTINF:-1 tvg-name="TEN SPORTS HD" tvg-logo="" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-name="SonyLiv (ENG)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (ENG)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
-#EXTINF:-1 tvg-name="SonyLiv (HIN)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (HIN)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
-#EXTINF:-1 tvg-name="SonyLiv (TEL)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (TEL)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
-#EXTINF:-1 tvg-name="SonyLiv (TAM)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (TAM)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
-#EXTINF:-1 tvg-name="SonyLiv (KAN)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (KAN)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
-#EXTINF:-1 tvg-name="CANAL5 MX FHD" tvg-logo="" group-title="30-11-2026",10:00 - 12:05 - Cruz Azul vs Club León - CANAL5 MX FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd
-#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="30-11-2026",10:00 - 12:05 - Cruz Azul vs Club León - HD QUALITY
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-name="EUROSPORT RU - FHD" tvg-logo="" group-title="30-11-2026",20:00 - 23:00 - SNOOKER  vs SNOOKER - EUROSPORT RU - FHD
+#KODIPROP:http-referer=https://spovt.ru
+https://spovt.ru/bpk-tv/000002478/tve/index.m3u8
+#EXTINF:-1 tvg-name="SD STREAM" tvg-logo="" group-title="30-11-2026",20:00 - 23:00 - SNOOKER  vs SNOOKER - SD STREAM
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+http://193.47.62.41/hls/SASASAAQQ.m3u8
+#EXTINF:-1 tvg-name="SD STREAM" tvg-logo="" group-title="30-11-2026",20:00 - 23:00 - SNOOKER  vs SNOOKER - SD STREAM
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+http://193.47.62.41/hls/SASASAAQ.m3u8
+#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="30-11-2026",20:30 - 22:35 - Belgium U17 vs Saudi Arabia U17 - HD QUALITY
 #KODIPROP:http-referer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",20:30 - 22:35 - Belgium U17 vs Saudi Arabia U17 - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8
 #EXTINF:-1 tvg-name="SonyLiv (Multi Audio)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",21:00 - 23:05 - Indian Super League - SonyLiv (Multi Audio)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd?
+#KODIPROP:inputstream.adaptive.license_key=9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd?
 #EXTINF:-1 tvg-name="SonyLiv - ALT" tvg-logo="" group-title="30-11-2026",21:00 - 23:05 - Indian Super League - SonyLiv - ALT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/tnvvjatiyl/out/v1/718072bf23214c7e8cf2c9e8c3e56747/cenc.mpd?
+#KODIPROP:inputstream.adaptive.license_key=9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vc8t3bdhzw/out/v1/e11799d83e264bac80e9a41a0217ba1b/cenc.mpd?
 #EXTINF:-1 tvg-name="SonyLiv (ENG)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",21:00 - 23:05 - Indian Super League - SonyLiv (ENG)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796002444~acl=/*~id=51909037647123752560230476447380~hmac=0e0a9d29ab932aa5a52cee15326b0021e13990241ff1bd784d20f43bb151473b
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c
 #EXTINF:-1 tvg-name="SonyLiv (HIN)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",21:00 - 23:05 - Indian Super League - SonyLiv (HIN)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796002444~acl=/*~id=51909037647123752560230476447380~hmac=0e0a9d29ab932aa5a52cee15326b0021e13990241ff1bd784d20f43bb151473b
-#EXTINF:-1 tvg-name="SonyLiv (BEN)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="30-11-2026",21:00 - 23:05 - Indian Super League - SonyLiv (BEN)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796002444~acl=/*~id=51909037647123752560230476447380~hmac=0e0a9d29ab932aa5a52cee15326b0021e13990241ff1bd784d20f43bb151473b
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c
 #EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",21:00 - 23:05 - Indian Super League - LOW QUALITY
 #KODIPROP:http-referer=http://www.fawanews.sc/
 #KODIPROP:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/DIIII.m3u8
+http://193.47.62.41/hls/GTTTT.m3u8
 #EXTINF:-1 tvg-name="WILLOW FHD" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - WILLOW FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd
 #EXTINF:-1 tvg-name="TNT SPORTS FHD" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - TNT SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-name="FANCODE FHD" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - FANCODE FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 #EXTINF:-1 tvg-name="WILLOW ALT" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - WILLOW ALT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd
+#EXTINF:-1 tvg-name="UNITE8 HIN HD" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - UNITE8 HIN HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 #EXTINF:-1 tvg-name="TEN SPORTS HD" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-name="FANCODE SD" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - FANCODE SD
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd
 #EXTINF:-1 tvg-name="ZEE ZEST (IND)" tvg-logo="" group-title="30-11-2026",21:30 - 01:15 - International League T20 - ZEE ZEST (IND)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -238,9 +227,83 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mp
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
-#EXTINF:-1 tvg-name="beIN SPORTS FHD" tvg-logo="" group-title="30-11-2026",23:00 - 01:05 - Göztepe vs Trabzonspor - beIN SPORTS FHD
+#EXTINF:-1 tvg-name="TSN SPORTS FHD" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg" group-title="30-11-2026",21:30 - 23:35 - Ireland U17 vs Ivoire U17 - TSN SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#EXTINF:-1 tvg-name="HD STREAM" tvg-logo="" group-title="30-11-2026",21:30 - 23:35 - Ireland U17 vs Ivoire U17 - HD STREAM
+#KODIPROP:http-referer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",21:30 - 23:35 - Ireland U17 vs Ivoire U17 - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/GTTTTQQ.m3u8
+#EXTINF:-1 tvg-name="FOX SPORTS FHD" tvg-logo="https://images.seeklogo.com/logo-png/28/1/fox-sports-logo-png_seeklogo-284763.png" group-title="30-11-2026",22:00 - 00:05 - Mexico U17 vs Argentina U17 - FOX SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+#EXTINF:-1 tvg-name="D SPORTS FHD" tvg-logo="" group-title="30-11-2026",22:00 - 00:05 - Mexico U17 vs Argentina U17 - D SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd
+#EXTINF:-1 tvg-name="TUDN MEXICO FHD" tvg-logo="" group-title="30-11-2026",22:00 - 00:05 - Mexico U17 vs Argentina U17 - TUDN MEXICO FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd
+#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="30-11-2026",22:00 - 00:05 - Mexico U17 vs Argentina U17 - HD QUALITY
+#KODIPROP:http-referer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",22:00 - 00:05 - Mexico U17 vs Argentina U17 - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8
+#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="30-11-2026",22:30 - 00:35 - Spain U17 vs Uzbekistan U17 - HD QUALITY
+#KODIPROP:http-referer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",22:30 - 00:35 - Spain U17 vs Uzbekistan U17 - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8
+#EXTINF:-1 tvg-name="D SPORTS FHD" tvg-logo="" group-title="30-11-2026",22:30 - 00:35 - Chile U17 vs Morocco U17 - D SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="30-11-2026",22:30 - 00:35 - Chile U17 vs Morocco U17 - HD QUALITY
+#KODIPROP:http-referer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",22:30 - 00:35 - Chile U17 vs Morocco U17 - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/ZJJJJAAA.m3u8
+#EXTINF:-1 tvg-name="beIN ENGLISH FHD" tvg-logo="" group-title="30-11-2026",23:00 - 01:05 - Göztepe vs Trabzonspor - beIN ENGLISH FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?
+#EXTINF:-1 tvg-name="beIN SPORTS FHD" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="30-11-2026",23:00 - 01:05 - Göztepe vs Trabzonspor - beIN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -254,6 +317,28 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",23:00 - 01:05 - Göztepe vs Trabzonspor - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/IIIIA.m3u8
+#EXTINF:-1 tvg-name="FIBA BASKET LIVE" tvg-logo="" group-title="30-11-2026",23:30 - 02:30 - Finland vs Estonia - FIBA BASKET LIVE
+#KODIPROP:http-referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61514/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="30-11-2026",23:30 - 02:30 - Finland vs Estonia - HD QUALITY
+#KODIPROP:http-referer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel25.m3u8?
+#EXTINF:-1 tvg-name="LOW QUALITY" tvg-logo="" group-title="30-11-2026",23:30 - 02:30 - Finland vs Estonia - LOW QUALITY
+#KODIPROP:http-referer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/IIIIAAA.m3u8
+#EXTINF:-1 tvg-name="FIBA BASKET LIVE" tvg-logo="" group-title="01-12-2026",00:00 - 03:00 - Hungary vs Slovenia - FIBA BASKET LIVE
+#KODIPROP:http-referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61516/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-name="HD QUALITY" tvg-logo="" group-title="01-12-2026",00:00 - 03:00 - Hungary vs Slovenia - HD QUALITY
+#KODIPROP:http-referer=https://xlz.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel41/playlist.m3u8?wsSecret=bfa5645625f8f5dda47fff24ec66bc9d&wsABSTime=1796095124
 #EXTINF:-1 tvg-name="beIN ENGLISH FHD" tvg-logo="" group-title="01-12-2026",00:30 - 02:35 - Lecce vs Atalanta - beIN ENGLISH FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -261,7 +346,37 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="beIN SPORTS FHD" tvg-logo="" group-title="01-12-2026",01:00 - 03:05 - Beşiktaş JK vs Galatasaray - beIN SPORTS FHD
+#EXTINF:-1 tvg-name="SKY SPORTS MIX" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVqp1Plsy44x_6pIyvUttdbXc5LMugRMGfldjYKQbI9X_X7txzS2d7WPph" group-title="01-12-2026",01:00 - 04:00 - Nashville Predators vs Ottawa Senators - SKY SPORTS MIX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-name="SKY TOP EVENT" tvg-logo="" group-title="01-12-2026",01:00 - 04:00 - Nashville Predators vs Ottawa Senators - SKY TOP EVENT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 tvg-name="TSN SPORTS FHD" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg" group-title="01-12-2026",01:00 - 04:00 - Nashville Predators vs Ottawa Senators - TSN SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 tvg-name="NHL LIVE [FHD]" tvg-logo="" group-title="01-12-2026",01:00 - 04:00 - Nashville Predators vs Ottawa Senators - NHL LIVE [FHD]
+https://taifood-blog.asia/embed/nhl/2026-11-30/ott-nsh
+#EXTINF:-1 tvg-name="beIN ENGLISH FHD" tvg-logo="" group-title="01-12-2026",01:00 - 03:05 - Beşiktaş JK vs Galatasaray - beIN ENGLISH FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-name="beIN SPORTS FHD" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="01-12-2026",01:00 - 03:05 - Beşiktaş JK vs Galatasaray - beIN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -275,13 +390,19 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
-#EXTINF:-1 tvg-name="beIN SPORTS3 FHD" tvg-logo="" group-title="01-12-2026",01:00 - 03:05 - Beşiktaş JK vs Galatasaray - beIN SPORTS3 FHD
+#EXTINF:-1 tvg-name="beIN SPORTS3 FHD" tvg-logo="https://play-lh.googleusercontent.com/jBDZq3aBmCXuvtuJHEasqsdYPRxMBGzYmEha4dMlgoIk19Zlh6BGQC08Zt6Ifrmzhg" group-title="01-12-2026",01:00 - 03:05 - Beşiktaş JK vs Galatasaray - beIN SPORTS3 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
+#EXTINF:-1 tvg-name="Laliga TV FHD" tvg-logo="" group-title="01-12-2026",02:30 - 04:50 - Real Oviedo vs Celta Fortuna - Laliga TV FHD
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 #EXTINF:-1 tvg-name="FUBO SPORTS FHD" tvg-logo="" group-title="01-12-2026",02:45 - 04:50 - Cagliari vs AC Milan - FUBO SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -345,20 +466,103 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
+#EXTINF:-1 tvg-name="SonyLiv FHD (ENG)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv FHD (ENG)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
+#EXTINF:-1 tvg-name="WILLOW - FHD" tvg-logo="https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - WILLOW - FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd
+#EXTINF:-1 tvg-name="TNT SPORTS FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2NSvkyk8Fx2UMBXFdEXS36TNepD6Uy8pMQveJnYRbDnXedcg2tttKHz3&s=10" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - TNT SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-name="SonyLiv - ALT" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv - ALT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
+#EXTINF:-1 tvg-name="WILLOW - ALT" tvg-logo="https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - WILLOW - ALT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd
+#EXTINF:-1 tvg-name="TAPMAD FHD" tvg-logo="" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - TAPMAD FHD
+#KODIPROP:http-referer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8?
+#EXTINF:-1 tvg-name="TEN SPORTS HD" tvg-logo="" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-name="SonyLiv (ENG)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (ENG)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
+#EXTINF:-1 tvg-name="SonyLiv (HIN)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (HIN)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
+#EXTINF:-1 tvg-name="SonyLiv (TEL)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (TEL)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
+#EXTINF:-1 tvg-name="SonyLiv (TAM)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (TAM)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
+#EXTINF:-1 tvg-name="SonyLiv (KAN)" tvg-logo="https://m.media-amazon.com/images/I/61JxXK7hNDL.png" group-title="01-12-2026",05:00 - 13:00 - New Zealand vs India - SonyLiv (KAN)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; sdk_gphone_x86_64 Build/TE1A.220922.033) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.71 Mobile Safari/537.36
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:00 - 10:00 - Charlotte Hornets vs Wizards - NBA LIVE [FHD]
-https://taifood-blog.asia/embed/nba/2026-11-29/mia-cle
+https://taifood-blog.asia/embed/nba/2026-11-30/wsh-cha
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:00 - 10:00 - Detroit Pistons vs Denver Nuggets - NBA LIVE [FHD]
-https://taifood-blog.asia/embed/nba/2026-11-27/mil-det
+https://taifood-blog.asia/embed/nba/2026-11-30/den-det
 #EXTINF:-1 tvg-name="NHL LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:00 - 10:00 - Rangers vs Carolina Hurricanes - NHL LIVE [FHD]
-https://taifood-blog.asia/embed/nhl/2026-11-25/car-tb
+https://taifood-blog.asia/embed/nhl/2026-11-30/car-nyr
+#EXTINF:-1 tvg-name="PREMIER SPORTS FHD" tvg-logo="https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI" group-title="01-12-2026",07:00 - 10:00 - Pittsburgh Penguins vs Blue Jackets - PREMIER SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 #EXTINF:-1 tvg-name="NHL LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:00 - 10:00 - Pittsburgh Penguins vs Blue Jackets - NHL LIVE [FHD]
-https://taifood-blog.asia/embed/nhl/2026-11-25/phi-wsh
+https://taifood-blog.asia/embed/nhl/2026-11-30/cbj-pit
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:30 - 10:30 - Brooklyn Nets vs Thunder - NBA LIVE [FHD]
 https://taifood-blog.asia/embed/nba/2026-11-27/phi-ind
+#EXTINF:-1 tvg-name="TSN SPORTS FHD" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg" group-title="01-12-2026",07:30 - 10:30 - Houston Rockets vs Lakers - TSN SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#EXTINF:-1 tvg-name="TSN5 SPORTS FHD" tvg-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg" group-title="01-12-2026",07:30 - 10:30 - Houston Rockets vs Lakers - TSN5 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:30 - 10:30 - Houston Rockets vs Lakers - NBA LIVE [FHD]
-https://taifood-blog.asia/embed/nba/2026-11-27/bkn-tor
+https://taifood-blog.asia/embed/nba/2026-11-30/lal-hou
+#EXTINF:-1 tvg-name="NOVA SPORTS FHD" tvg-logo="" group-title="01-12-2026",07:30 - 10:30 - Maple Leafs vs Philadelphia Flyers - NOVA SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #EXTINF:-1 tvg-name="NHL LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:30 - 10:30 - Maple Leafs vs Philadelphia Flyers - NHL LIVE [FHD]
-https://taifood-blog.asia/embed/nhl/2026-11-27/nyr-chi
+https://taifood-blog.asia/embed/nhl/2026-11-30/phi-tor
 #EXTINF:-1 tvg-name="NHL LIVE [FHD]" tvg-logo="" group-title="01-12-2026",07:30 - 10:30 - Winnipeg Jets vs Chicago Blackhawks - NHL LIVE [FHD]
 https://taifood-blog.asia/embed/nhl/2026-11-27/wpg-nyi
 #EXTINF:-1 tvg-name="WWE RAW [FHD]" tvg-logo="" group-title="01-12-2026",08:00 - 10:30 - WWE Raw - WWE RAW [FHD]
@@ -366,7 +570,7 @@ https://embedindia.st/embed/wwe/2026-08-24
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",08:00 - 11:00 - Dallas Mavericks vs Boston Celtics - NBA LIVE [FHD]
 https://taifood-blog.asia/embed/nba/2026-11-25/lac-mem
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",08:00 - 11:00 - Milwaukee Bucks vs Spurs - NBA LIVE [FHD]
-https://taifood-blog.asia/embed/nba/2026-11-23/cle-chi
+https://taifood-blog.asia/embed/nba/2026-11-30/sa-mil
 #EXTINF:-1 tvg-name="PREMIER SPORTS FHD" tvg-logo="https://play-lh.googleusercontent.com/zG_ZS5v4PfHqWqWLkpVkZB9wRu9MJmEqD4tNpeIYwLOcjU3INQlFeTxoVgwV1R2CbcsI" group-title="01-12-2026",09:30 - 12:30 - Utah Mammoth vs Canadiens - PREMIER SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -375,9 +579,9 @@ https://taifood-blog.asia/embed/nba/2026-11-23/cle-chi
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 #EXTINF:-1 tvg-name="NHL LIVE [FHD]" tvg-logo="" group-title="01-12-2026",09:30 - 12:30 - Utah Mammoth vs Canadiens - NHL LIVE [FHD]
-https://taifood-blog.asia/embed/nhl/2026-11-25/uta-min
+https://taifood-blog.asia/embed/nhl/2026-11-30/mtl-uta
 #EXTINF:-1 tvg-name="NBA LIVE [FHD]" tvg-logo="" group-title="01-12-2026",10:00 - 13:00 - Sacramento Kings vs Pelicans - NBA LIVE [FHD]
-https://taifood-blog.asia/embed/nba/2026-11-27/dal-phx
+https://taifood-blog.asia/embed/nba/2026-11-30/no-sac
 #EXTINF:-1 tvg-name="WILLOW - FHD" tvg-logo="https://s21.q4cdn.com/819998841/files/doc_news/2024/May/Willow-logo-transparent-cb.png" group-title="01-12-2026",15:10 - 19:00 - WBBL - WILLOW - FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
